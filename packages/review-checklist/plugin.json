@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "review-checklist",
+  "name": "Review session checklist",
+  "version": "1.0.0",
+  "kind": "document",
+  "entry": "checklist.txt",
+  "scope": "personal",
+  "permissions": [
+    "print"
+  ],
+  "license": "MIT"
+}

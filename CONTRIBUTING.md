@@ -1,0 +1,9 @@
+# Submit a plugin
+
+1. Branch from `main` or fork this repository. Create `packages/<id>/` where the lowercase, hyphenated directory name matches the manifest ID.
+2. Include a `plugin.json` manifest, your entry file, a README with installation and verification steps, and your license or asset credits. See the example package. Fields are `schema` (1), `id`, `name`, `version` (major.minor.patch), `kind` (document, tool, project), `entry` (relative file inside the package), `scope` (personal, terminal, shared), `permissions` (a list), and `license`. Name the permissions your package actually needs. The printable document example uses `print`.
+3. A document is UTF-8 plain text or Markdown. For a project, provide a project index plus portable assets. For a tool, include readable source, its entry point, dependencies and a reproducible run or test command. Describe desktop controls, shared state and migration behaviour. Keep user records, credentials, private film assets and machine-specific settings out of contributions.
+4. Run `python tools/check.py` (Python 3.9+) and your own package tests. Describe exactly what you tested. A manifest check only verifies the package layout.
+5. Push your branch. Open a pull request to **timschendot-commits/virtual-creative-office-plugins**, base **main**. People without write access can push to their fork and select the original repository as the PR base. Include the plugin ID, version, user workflow and test results in the PR.
+
+The host maintainer reviews open PRs and newly merged packages. Host integration checks include access from a seated desktop, window closing and reopening, appropriate state isolation and printed output when relevant. The screening desk and audience projection are separate surfaces. To update a package, keep its ID, increase its version, and describe any migration.
