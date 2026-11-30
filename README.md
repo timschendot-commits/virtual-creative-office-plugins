@@ -1,7 +1,7 @@
 # Virtual Creative Office Plugins
 
-Community extensions for a shared virtual creative office. Contributors can add a printable document, a project, or an interactive desk tool.
+A public library for reusable virtual-office tools, platform architecture and operating instructions. The [printable handoff](docs/AI-HANDOFF.zh-CN.txt) gives a contributor's AI the information it needs to build a tool without access to a live workspace.
 
-Start with [the contributor guide](CONTRIBUTING.md). A [printable Chinese handoff for your AI](docs/AI-HANDOFF.zh-CN.txt) explains the desks, shared screening room, file transfers, and how to send your contribution here. The [review checklist](packages/review-checklist/) is a complete printable extension.
+Start with the [contributor guide](CONTRIBUTING.md). The [printable checklist](packages/review-checklist/) is a small example of a document that supports a workflow. The desktop host is distributed separately. Maintainers test contributions in a local host before including them in a build.
 
-The desktop host is distributed separately. Submissions enter the studio through maintainer review and testing. Submitting a pull request makes the package available for review. The integrated version is delivered in a subsequent office build.
+Only submit material that can be published as-is. Use invented data for examples. Creative work, unpublished plans, personal preferences, identities, correspondence, credentials and session exports belong in the contributor's private workspace. This applies to forks, branch and commit names, issues, pull requests, attachments and test output as well as package files. A public pull request is visible before review.

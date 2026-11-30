@@ -15,7 +15,7 @@ def validate(folder):
         raise ValueError("invalid schema or package ID")
     if not re.fullmatch(r"(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)", manifest["version"]):
         raise ValueError("expected a major.minor.patch version")
-    if manifest["kind"] not in ("tool", "document", "project") or manifest["scope"] not in ("personal", "terminal", "shared"):
+    if manifest["kind"] not in ("tool", "document") or manifest["scope"] not in ("personal", "terminal", "shared"):
         raise ValueError("unknown kind or scope")
     for key in ("license", "name"):
         if not isinstance(manifest[key], str) or not manifest[key].strip():
